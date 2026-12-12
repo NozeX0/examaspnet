@@ -1,0 +1,15 @@
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\bin\Debug\net10.0\RoomBooking.Application.deps.json
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\bin\Debug\net10.0\RoomBooking.Application.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\bin\Debug\net10.0\RoomBooking.Application.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\bin\Debug\net10.0\RoomBooking.Domain.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\bin\Debug\net10.0\RoomBooking.Domain.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.AssemblyInfo.cs
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBook.491AE32B.Up2Date
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\refint\RoomBooking.Application.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\RoomBooking.Application.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Application\obj\Debug\net10.0\ref\RoomBooking.Application.dll

@@ -1,0 +1,17 @@
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Infrastructure.deps.json
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Infrastructure.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Infrastructure.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Application.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Domain.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Application.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\bin\Debug\net10.0\RoomBooking.Domain.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.AssemblyInfo.cs
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBook.432D2E35.Up2Date
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\refint\RoomBooking.Infrastructure.dll
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\RoomBooking.Infrastructure.pdb
+C:\Users\Пользователь\Downloads\examaspnet\RoomBooking.Infrastructure\obj\Debug\net10.0\ref\RoomBooking.Infrastructure.dll
